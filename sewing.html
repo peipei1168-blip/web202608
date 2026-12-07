@@ -1,0 +1,2997 @@
+<!DOCTYPE html>
+
+<html lang="zh-TW">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>針間時光｜STITCH &amp; STORY 縫紉設計學院</title>
+<!-- Bootstrap 5 -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+<!-- Font Awesome 圖示 -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet"/>
+<!-- Animate.css -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" rel="stylesheet"/>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600;700;900&amp;display=swap" rel="stylesheet"/>
+<style>
+        /* ===== 01 全站色彩 ===== */
+        :root {
+            --pink: #F4AFC5;
+            --pink-light: #FFF0F5;
+            --pink-dark: #B85C7B;
+            --black: #222222;
+            --cream: #FFF9F5;
+            --brown: #4A352D;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 100px;
+        }
+
+        body {
+            font-family: "Noto Serif TC", serif;
+            background: var(--cream);
+            color: var(--black);
+        }
+
+        section {
+            padding: 75px 0;
+        }
+
+        .section-title {
+            font-weight: 900;
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .section-title::after {
+            content: "";
+            display: block;
+            width: 65px;
+            height: 4px;
+            background: var(--pink);
+            margin: 18px auto 0;
+        }
+
+        .pink-text {
+            color: var(--pink-dark);
+        }
+
+        .btn-pink {
+            background: var(--pink);
+            color: var(--black);
+            border: 1px solid var(--pink);
+            border-radius: 8px;
+            font-weight: 700;
+            padding: 10px 22px;
+        }
+
+        .btn-pink:hover {
+            background: var(--pink-dark);
+            color: white;
+        }
+
+        /* ===== 02 社群導覽列 ===== */
+        .social-bar {
+            background: #30363B;
+            padding: 10px 0;
+        }
+
+        .social-bar a {
+            margin-left: 22px;
+            font-size: 19px;
+            text-decoration: none;
+            transition: .3s;
+        }
+
+        .social-bar a:hover {
+            opacity: .7;
+        }
+
+        /* ===== 03 主選單 ===== */
+        .navbar {
+            background: #222222;
+        }
+
+        .navbar-brand {
+            color: var(--pink) !important;
+            font-size: 21px;
+            font-weight: 900;
+        }
+
+        .navbar .nav-link {
+            color: white;
+            font-weight: 600;
+            margin-right: 10px;
+        }
+
+        .navbar .nav-link:hover {
+            color: var(--pink);
+        }
+
+        .navbar .nav-link i {
+            margin-right: 5px;
+        }
+
+        .navbar-toggler {
+            border-color: var(--pink);
+        }
+
+        .navbar-toggler-icon {
+            filter: invert(1);
+        }
+
+        /* ===== 04 首頁 Banner ===== */
+        .hero {
+            min-height: 530px;
+            display: flex;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(
+                120deg,
+                #FFF0F5,
+                #F7C4D6
+            );
+        }
+
+        .hero-icon {
+            font-size: 52px;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 {
+            font-weight: 900;
+            font-size: clamp(30px, 4vw, 46px);
+            letter-spacing: 3px;
+        }
+
+        .hero p {
+            line-height: 2;
+        }
+
+        /* ===== 05 快速入口 ===== */
+        .quick-section {
+            background: white;
+        }
+
+        .quick-card {
+            display: block;
+            height: 100%;
+            padding: 25px 12px;
+            border-radius: 15px;
+            text-align: center;
+            background: var(--pink-light);
+            color: var(--black);
+            text-decoration: none;
+            transition: .3s;
+        }
+
+        .quick-card:hover {
+            background: var(--pink);
+            color: var(--black);
+            transform: translateY(-6px);
+        }
+
+        .quick-card i {
+            display: block;
+            font-size: 30px;
+            margin-bottom: 13px;
+        }
+
+        /* ===== 06 品牌故事 ===== */
+        .about-section {
+            background: var(--cream);
+        }
+
+        .about-img {
+            width: 100%;
+            height: 390px;
+            object-fit: cover;
+            border-radius: 18px;
+        }
+
+        /* ===== 07 課程卡片 ===== */
+        .course-section {
+            background: var(--pink-light);
+        }
+
+        .course-card {
+            height: 100%;
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px #00000012;
+            transition: .3s;
+        }
+
+        .course-card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 12px 25px #00000020;
+        }
+
+        .course-card img {
+            width: 100%;
+            height: 210px;
+            object-fit: cover;
+        }
+
+        .course-card .card-body {
+            padding: 22px;
+        }
+
+        .course-card h3 {
+            font-size: 19px;
+            font-weight: 800;
+        }
+
+        .course-card p {
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        .course-icon {
+            color: var(--pink-dark);
+            margin-right: 8px;
+        }
+
+        /* ===== 08 學習特色 ===== */
+        .feature-section {
+            background: white;
+        }
+
+        .feature-box {
+            height: 100%;
+            text-align: center;
+            padding: 35px 20px;
+            border: 1px solid #F2D7E1;
+            border-radius: 15px;
+        }
+
+        .feature-box i {
+            font-size: 38px;
+            color: var(--pink-dark);
+            margin-bottom: 20px;
+        }
+
+        /* ===== 09 學習時間軸 ===== */
+        .timeline {
+            border-left: 3px solid var(--pink);
+            padding-left: 30px;
+            max-width: 800px;
+            margin: auto;
+        }
+
+        .timeline-item {
+            position: relative;
+            padding-bottom: 30px;
+        }
+
+        .timeline-item::before {
+            content: "";
+            position: absolute;
+            left: -39px;
+            top: 5px;
+            width: 15px;
+            height: 15px;
+            background: var(--pink-dark);
+            border-radius: 50%;
+        }
+
+        /* ===== 10 作品展示 ===== */
+        .gallery-section {
+            background: var(--pink-light);
+        }
+
+        .gallery-img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 12px;
+            transition: .3s;
+        }
+
+        .gallery-img:hover {
+            transform: scale(1.03);
+        }
+
+        /* ===== 11 FAQ ===== */
+        .accordion-button:not(.collapsed) {
+            background: var(--pink-light);
+            color: var(--brown);
+        }
+
+        /* ===== 12 表單 ===== */
+        .registration-section {
+            background: var(--pink-light);
+        }
+
+        .form-panel {
+            background: white;
+            border-radius: 18px;
+            overflow: hidden;
+            box-shadow: 0 8px 30px #00000012;
+        }
+
+        .form-head {
+            background: var(--black);
+            color: white;
+            padding: 25px;
+        }
+
+        .form-body {
+            padding: 30px;
+        }
+
+        .form-group-title {
+            border-left: 5px solid var(--pink);
+            padding-left: 12px;
+            margin: 30px 0 20px;
+            font-weight: 900;
+        }
+
+        .form-control:focus,
+        .form-select:focus {
+            border-color: var(--pink);
+            box-shadow: 0 0 0 .2rem #F4AFC544;
+        }
+
+        .form-check-input:checked {
+            background-color: var(--pink-dark);
+            border-color: var(--pink-dark);
+        }
+
+        /* ===== 13 頁尾 ===== */
+        footer {
+            background: var(--black);
+            color: white;
+            padding: 45px 0 20px;
+        }
+
+        footer a {
+            color: #F4C4D4;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            color: white;
+        }
+
+        /* ===== 14 RWD ===== */
+        @media(max-width: 767px) {
+            section {
+                padding: 50px 0;
+            }
+
+            .hero {
+                min-height: 430px;
+            }
+
+            .course-card img {
+                height: 190px;
+            }
+
+            .gallery-img {
+                height: 150px;
+            }
+
+            .form-body {
+                padding: 20px;
+            }
+        }
+    
+
+/* ===== 延伸樣式 ===== */
+
+
+/* S07 專業師資卡片 */
+
+.teacher-card {
+    transition: all 0.4s ease;
+    border-bottom: 4px solid #F4AFC5;
+}
+
+/* 滑鼠移入時向上浮動 */
+.teacher-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 15px 35px
+                rgba(184, 92, 123, 0.25) !important;
+}
+
+/* 圓形講師圖示 */
+.teacher-avatar {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    background: #FFF0F5;
+    color: #B85C7B;
+    border: 4px solid #F4AFC5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+    transition: all 0.4s ease;
+}
+
+/* 滑鼠移入時改變顏色 */
+.teacher-card:hover .teacher-avatar {
+    background: #B85C7B;
+    color: #FFFFFF;
+}
+
+
+/* ===== 延伸樣式 ===== */
+
+#readProgress{position:fixed;top:0;left:0;height:4px;width:0;background:#F4AFC5;z-index:1100;pointer-events:none}
+#backTop{position:fixed;right:20px;bottom:20px;z-index:1030;display:none;border-radius:50%;width:48px;height:48px;padding:0}#backTop.visible{display:block}
+#mainNav .nav-link.active{color:#F4AFC5!important;border-bottom:2px solid #F4AFC5}
+.filter-btn.active{background:#B85C7B;color:white}.course-table th{background:#292329;color:white}.course-table td{vertical-align:middle}
+@media(max-width:767px){.course-table thead{display:none}.course-table,.course-table tbody,.course-table tr,.course-table td{display:block;width:100%}.course-table tr{margin-bottom:15px;border:1px solid #F2D7E1;border-radius:12px;overflow:hidden}.course-table td{display:flex;justify-content:space-between;gap:12px;text-align:right}.course-table td::before{content:attr(data-th);font-weight:bold;color:#B85C7B;text-align:left}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head>
+<body>
+<div aria-hidden="true" id="readProgress"></div>
+<button aria-label="返回頂端" class="btn btn-pink shadow" id="backTop" type="button"><i class="fa-solid fa-arrow-up"></i></button>
+<!-- =====================================
+         SECTION 01 社群媒體
+    ====================================== -->
+<div class="social-bar">
+<div class="container text-end">
+<a aria-label="Facebook" href="https://www.facebook.com/" rel="noopener noreferrer" target="_blank">
+<i class="fa-brands fa-square-facebook" style="color:#1877F2"></i>
+</a>
+<a aria-label="Instagram" href="https://www.instagram.com/" rel="noopener noreferrer" target="_blank">
+<i class="fa-brands fa-instagram" style="color:#E4405F"></i>
+</a>
+<a aria-label="LINE" href="https://line.me/" rel="noopener noreferrer" target="_blank">
+<i class="fa-brands fa-line" style="color:#06C755"></i>
+</a>
+<a aria-label="YouTube" href="https://www.youtube.com/" rel="noopener noreferrer" target="_blank">
+<i class="fa-brands fa-youtube" style="color:#FF0000"></i>
+</a>
+</div>
+</div>
+<!-- =====================================
+         SECTION 02 Navbar 主選單
+    ====================================== -->
+<nav class="navbar navbar-expand-lg sticky-top" data-bs-theme="dark" id="mainNav">
+<div class="container">
+<!-- 品牌名稱 -->
+<a class="navbar-brand" href="#home">
+<i class="fa-solid fa-scissors me-2"></i>
+                Sewing Atelier
+            </a>
+<!-- 手機選單按鈕 -->
+<button aria-controls="navbarMenu" aria-expanded="false" aria-label="展開選單" class="navbar-toggler" data-bs-target="#navbarMenu" data-bs-toggle="collapse" type="button">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="collapse navbar-collapse" id="navbarMenu">
+<!-- 左側選單 -->
+<ul class="navbar-nav me-auto">
+<li class="nav-item">
+<a class="nav-link" href="#home">
+<i class="fa-solid fa-house"></i>
+                            首頁
+                        </a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="#about">
+<i class="fa-solid fa-heart"></i>
+                            品牌故事
+                        </a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="#courses">
+<i class="fa-solid fa-scissors"></i>
+                            縫紉課程
+                        </a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="#features">
+<i class="fa-solid fa-users"></i>
+                            教學特色
+                        </a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="#gallery">
+<i class="fa-solid fa-images"></i>
+                            作品展示
+                        </a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="#faq">
+<i class="fa-solid fa-circle-question"></i>
+                            FAQ
+                        </a>
+</li>
+</ul>
+<!-- 右側註冊與登入 -->
+<div class="d-flex flex-wrap gap-2">
+<button class="btn btn-outline-light" data-bs-target="#registerModal" data-bs-toggle="modal">
+<i class="fa-solid fa-user-plus"></i>
+                        註冊
+                    </button>
+<button class="btn btn-pink" data-bs-target="#loginModal" data-bs-toggle="modal">
+<i class="fa-solid fa-right-to-bracket"></i>
+                        登入
+                    </button>
+</div>
+</div>
+</div>
+</nav>
+<!-- =====================================
+         SECTION 03 首頁 Banner
+    ====================================== -->
+<!-- S03 首頁 Carousel 輪播 -->
+<header id="home">
+<div class="carousel slide" data-bs-interval="5000" data-bs-ride="carousel" id="sewingCarousel">
+<!-- 下方輪播指示器 -->
+<div class="carousel-indicators">
+<button aria-current="true" aria-label="第一張" class="active" data-bs-slide-to="0" data-bs-target="#sewingCarousel" type="button">
+</button>
+<button aria-label="第二張" data-bs-slide-to="1" data-bs-target="#sewingCarousel" type="button">
+</button>
+<button aria-label="第三張" data-bs-slide-to="2" data-bs-target="#sewingCarousel" type="button">
+</button>
+</div>
+<!-- 輪播圖片內容 -->
+<div class="carousel-inner">
+<!-- 第一張 -->
+<div class="carousel-item active">
+<img alt="精品縫紉教學" class="d-block w-100" src="sewing001.jpg" style="height:75vh; object-fit:cover;
+                            filter:brightness(55%);"/>
+<div class="carousel-caption top-50 translate-middle-y bottom-auto">
+<div class="mb-3">
+                        STITCH &amp; STORY
+                    </div>
+<h1 class="fw-bold mb-4" style="font-size:clamp(28px,5vw,60px);
+                               color:#F4AFC5;">
+                        縫出屬於自己的美好生活
+                    </h1>
+<p class="fs-5">
+                        一針一線，編織生活中的溫柔時光。
+                    </p>
+<a class="btn btn-pink mt-3" href="#courses">
+<i class="fa-solid fa-scissors me-2"></i>
+                        探索課程
+
+                    </a>
+</div>
+</div>
+<!-- 第二張 -->
+<div class="carousel-item">
+<img alt="服裝打版設計" class="d-block w-100" src="sewing003.jpg" style="height:75vh; object-fit:cover;
+                            filter:brightness(55%);"/>
+<div class="carousel-caption top-50 translate-middle-y bottom-auto">
+<div class="mb-3">
+                        FASHION &amp; DESIGN
+                    </div>
+<h2 class="fw-bold mb-4" style="font-size:clamp(28px,5vw,60px);
+                               color:#F4AFC5;">
+                        從零開始，創造自己的風格
+                    </h2>
+<p class="fs-5">
+                        服裝打版・專業縫製・設計美學
+                    </p>
+<a class="btn btn-pink mt-3" href="#courses">
+                        了解專業課程
+                    </a>
+</div>
+</div>
+<!-- 第三張 -->
+<div class="carousel-item">
+<img alt="縫紉手作創意" class="d-block w-100" src="sewing008.jpg" style="height:75vh; object-fit:cover;
+                            filter:brightness(55%);"/>
+<div class="carousel-caption top-50 translate-middle-y bottom-auto">
+<div class="mb-3">
+                        HANDMADE LIFESTYLE
+                    </div>
+<h2 class="fw-bold mb-4" style="font-size:clamp(28px,5vw,60px);
+                               color:#F4AFC5;">
+                        讓手作成為生活的美學
+                    </h2>
+<p class="fs-5">
+                        探索無限創意，完成專屬作品。
+                    </p>
+<a class="btn btn-pink mt-3" href="#registration">
+                        預約課程諮詢
+                    </a>
+</div>
+</div>
+</div>
+<!-- 上一張按鈕 -->
+<button class="carousel-control-prev" data-bs-slide="prev" data-bs-target="#sewingCarousel" type="button">
+<span aria-hidden="true" class="carousel-control-prev-icon">
+</span>
+<span class="visually-hidden">上一張</span>
+</button>
+<!-- 下一張按鈕 -->
+<button class="carousel-control-next" data-bs-slide="next" data-bs-target="#sewingCarousel" type="button">
+<span aria-hidden="true" class="carousel-control-next-icon">
+</span>
+<span class="visually-hidden">下一張</span>
+</button>
+</div>
+</header>
+<!-- =====================================
+         SECTION 04 八個快速入口
+    ====================================== -->
+
+<!-- =====================================
+         SECTION 05 品牌故事
+    ====================================== -->
+
+<!-- =====================================
+         SECTION 06 八大縫紉課程
+    ====================================== -->
+<!-- S04 CounterUp 教學成果數字動畫 -->
+
+<!-- S06 品牌經營理念 -->
+
+<!-- S07 專業師資介紹 -->
+
+
+<!-- =====================================
+         SECTION 07 學習特色
+    ====================================== -->
+<!-- S08 課程價格與方案 -->
+
+
+
+<!-- =====================================
+         SECTION 08 教學方式
+    ====================================== -->
+
+<!-- =====================================
+         SECTION 09 學習路線
+    ====================================== -->
+
+
+<!-- =====================================
+         SECTION 10 工作室介紹
+    ====================================== -->
+
+<!-- =====================================
+         SECTION 11 作品展示
+    ====================================== -->
+
+<!-- =====================================
+         SECTION 12 FAQ
+    ====================================== -->
+
+<!-- =====================================
+         SECTION 13 課程意向表單
+    ====================================== -->
+
+<!-- =====================================
+         SECTION 14 Footer
+    ====================================== -->
+<!-- S09 Google Maps 教室位置 -->
+
+<!-- S09 AJAX JSON 課程諮詢表單 -->
+
+<!-- S10 人才招募 -->
+
+<section class="quick-section" id="quick">
+<div class="container">
+<h2 class="section-title">
+<i class="fa-solid fa-grip pink-text me-2"></i>
+                探索針間時光
+            </h2>
+<div class="row row-cols-2 row-cols-md-4 g-3">
+<div class="col">
+<a class="quick-card" href="#about">
+<i class="fa-solid fa-heart"></i>
+                        品牌故事
+                    </a>
+</div>
+<div class="col">
+<a class="quick-card" href="#courses">
+<i class="fa-solid fa-scissors"></i>
+                        縫紉課程
+                    </a>
+</div>
+<div class="col">
+<a class="quick-card" href="#features">
+<i class="fa-solid fa-star"></i>
+                        學習特色
+                    </a>
+</div>
+<div class="col">
+<a class="quick-card" href="#teaching">
+<i class="fa-solid fa-chalkboard-user"></i>
+                        教學方式
+                    </a>
+</div>
+<div class="col">
+<a class="quick-card" href="#learning">
+<i class="fa-solid fa-route"></i>
+                        學習路線
+                    </a>
+</div>
+<div class="col">
+<a class="quick-card" href="#studio">
+<i class="fa-solid fa-store"></i>
+                        工作室
+                    </a>
+</div>
+<div class="col">
+<a class="quick-card" href="#gallery">
+<i class="fa-solid fa-images"></i>
+                        作品展示
+                    </a>
+</div>
+<div class="col">
+<a class="quick-card" href="#registration">
+<i class="fa-solid fa-clipboard-list"></i>
+                        課程諮詢
+                    </a>
+</div>
+</div>
+</div>
+</section>
+
+<section class="course-section" id="courses">
+<div class="container">
+<h2 class="section-title">
+<i class="fa-solid fa-book-open pink-text me-2"></i>
+                精選縫紉課程 COURSES
+            </h2>
+<div aria-label="課程分類" class="d-flex flex-wrap justify-content-center gap-2 mb-4" id="courseFilters">
+<button aria-pressed="true" class="btn btn-pink filter-btn active" data-filter="all" type="button">全部課程</button>
+<button aria-pressed="false" class="btn btn-pink filter-btn" data-filter="basic" type="button">基礎入門</button>
+<button aria-pressed="false" class="btn btn-pink filter-btn" data-filter="craft" type="button">生活手作</button>
+<button aria-pressed="false" class="btn btn-pink filter-btn" data-filter="design" type="button">服裝設計</button></div><p aria-live="polite" class="text-center pink-text" id="filterCount">共 8 門課程</p>
+<div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">
+<!-- 課程 1 -->
+<div class="col" data-category="basic">
+<div class="course-card">
+<img alt="縫紉入門基礎班" src="sewing001.jpg"/>
+<div class="card-body">
+<h3>
+<i class="fa-solid fa-scissors course-icon"></i>
+                                縫紉入門基礎班
+                            </h3>
+<p>
+                                從認識工具開始，學習基本縫製技巧。
+                            </p>
+<a class="btn btn-pink btn-sm" href="#registration">
+                                了解課程
+                            </a>
+</div>
+</div>
+</div>
+<!-- 課程 2 -->
+<div class="col" data-category="craft">
+<div class="course-card">
+<img alt="手作布包設計班" src="sewing002.jpg"/>
+<div class="card-body">
+<h3>
+<i class="fa-solid fa-bag-shopping course-icon"></i>
+                                手作布包設計班
+                            </h3>
+<p>
+                                親手製作實用又有個性的生活布包。
+                            </p>
+<a class="btn btn-pink btn-sm" href="#registration">
+                                了解課程
+                            </a>
+</div>
+</div>
+</div>
+<!-- 課程 3 -->
+<div class="col" data-category="design">
+<div class="course-card">
+<img alt="服裝打版基礎班" src="sewing003.jpg"/>
+<div class="card-body">
+<h3>
+<i class="fa-solid fa-ruler-combined course-icon"></i>
+                                服裝打版基礎班
+                            </h3>
+<p>
+                                學習版型製作與服裝結構的基本概念。
+                            </p>
+<a class="btn btn-pink btn-sm" href="#registration">
+                                了解課程
+                            </a>
+</div>
+</div>
+</div>
+<!-- 課程 4 -->
+<div class="col" data-category="design">
+<div class="course-card">
+<img alt="洋裝設計實作班" src="sewing004.jpg"/>
+<div class="card-body">
+<h3>
+<i class="fa-solid fa-shirt course-icon"></i>
+                                洋裝設計實作班
+                            </h3>
+<p>
+                                從布料選擇到完成專屬的服裝作品。
+                            </p>
+<a class="btn btn-pink btn-sm" href="#registration">
+                                了解課程
+                            </a>
+</div>
+</div>
+</div>
+<!-- 課程 5 -->
+<div class="col" data-category="craft">
+<div class="course-card">
+<img alt="手工刺繡美學班" src="sewing005.jpg"/>
+<div class="card-body">
+<h3>
+<i class="fa-solid fa-wand-magic-sparkles course-icon"></i>
+                                手工刺繡美學班
+                            </h3>
+<p>
+                                以針線與色彩創造細膩的刺繡作品。
+                            </p>
+<a class="btn btn-pink btn-sm" href="#registration">
+                                了解課程
+                            </a>
+</div>
+</div>
+</div>
+<!-- 課程 6 -->
+<div class="col" data-category="craft">
+<div class="course-card">
+<img alt="創意拼布設計班" src="sewing006.jpg"/>
+<div class="card-body">
+<h3>
+<i class="fa-solid fa-palette course-icon"></i>
+                                創意拼布設計班
+                            </h3>
+<p>
+                                透過布料拼接展現個人的設計風格。
+                            </p>
+<a class="btn btn-pink btn-sm" href="#registration">
+                                了解課程
+                            </a>
+</div>
+</div>
+</div>
+<!-- 課程 7 -->
+<div class="col" data-category="craft">
+<div class="course-card">
+<img alt="生活布藝手作班" src="sewing007.jpg"/>
+<div class="card-body">
+<h3>
+<i class="fa-solid fa-house-heart course-icon"></i>
+                                生活布藝手作班
+                            </h3>
+<p>
+                                製作具有溫度與美感的居家布製品。
+                            </p>
+<a class="btn btn-pink btn-sm" href="#registration">
+                                了解課程
+                            </a>
+</div>
+</div>
+</div>
+<!-- 課程 8 -->
+<div class="col" data-category="design">
+<div class="course-card">
+<img alt="進階縫紉創作班" src="sewing008.jpg"/>
+<div class="card-body">
+<h3>
+<i class="fa-solid fa-award course-icon"></i>
+                                進階縫紉創作班
+                            </h3>
+<p>
+                                結合縫紉技術與創意，完成個人作品。
+                            </p>
+<a class="btn btn-pink btn-sm" href="#registration">
+                                了解課程
+                            </a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="gallery-section" id="gallery">
+<div class="container">
+<h2 class="section-title">
+<i class="fa-solid fa-images pink-text"></i>
+                創作作品展示
+            </h2>
+<div class="row g-3">
+<div class="col-6 col-md-3">
+<img alt="縫紉作品1" class="gallery-img" src="sewing001.jpg"/>
+</div>
+<div class="col-6 col-md-3">
+<img alt="縫紉作品2" class="gallery-img" src="sewing002.jpg"/>
+</div>
+<div class="col-6 col-md-3">
+<img alt="縫紉作品3" class="gallery-img" src="sewing003.jpg"/>
+</div>
+<div class="col-6 col-md-3">
+<img alt="縫紉作品4" class="gallery-img" src="sewing004.jpg"/>
+</div>
+<div class="col-6 col-md-3">
+<img alt="縫紉作品5" class="gallery-img" src="sewing005.jpg"/>
+</div>
+<div class="col-6 col-md-3">
+<img alt="縫紉作品6" class="gallery-img" src="sewing006.jpg"/>
+</div>
+<div class="col-6 col-md-3">
+<img alt="縫紉作品7" class="gallery-img" src="sewing007.jpg"/>
+</div>
+<div class="col-6 col-md-3">
+<img alt="縫紉作品8" class="gallery-img" src="sewing008.jpg"/>
+</div>
+</div>
+</div>
+</section>
+
+<section class="course-section" id="learning">
+<div class="container">
+<h2 class="section-title">
+<i class="fa-solid fa-route pink-text"></i>
+                縫紉學習路線
+            </h2>
+<div class="timeline">
+<div class="timeline-item">
+<h4>第一階段｜縫紉基礎</h4>
+<p>認識工具、穿線與基本車縫。</p>
+</div>
+<div class="timeline-item">
+<h4>第二階段｜生活布作</h4>
+<p>練習裁剪、拼接與收邊。</p>
+</div>
+<div class="timeline-item">
+<h4>第三階段｜服裝設計</h4>
+<p>學習量身、紙型與服裝結構。</p>
+</div>
+<div class="timeline-item">
+<h4>第四階段｜個人創作</h4>
+<p>完成具有個人風格的作品。</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="teaching">
+<div class="container">
+<h2 class="section-title">
+<i class="fa-solid fa-chalkboard-user pink-text"></i>
+                教學方式
+            </h2>
+<div class="row g-4 text-center">
+<div class="col-md-4">
+<i class="fa-solid fa-toolbox fa-3x pink-text mb-3"></i>
+<h4>01 認識材料與工具</h4>
+<p>了解布料、針線與縫紉機。</p>
+</div>
+<div class="col-md-4">
+<i class="fa-solid fa-person-chalkboard fa-3x pink-text mb-3"></i>
+<h4>02 示範與實際操作</h4>
+<p>透過示範及練習建立技巧。</p>
+</div>
+<div class="col-md-4">
+<i class="fa-solid fa-trophy fa-3x pink-text mb-3"></i>
+<h4>03 完成個人作品</h4>
+<p>將設計想法實際完成。</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="feature-section" id="features">
+<div class="container">
+<h2 class="section-title">我們的學習特色</h2>
+<div class="row g-4">
+<div class="col-md-4">
+<div class="feature-box">
+<i class="fa-solid fa-seedling"></i>
+<h4>零基礎友善</h4>
+<p>
+                            從認識工具開始，循序漸進學習。
+                        </p>
+</div>
+</div>
+<div class="col-md-4">
+<div class="feature-box">
+<i class="fa-solid fa-hands-holding-circle"></i>
+<h4>重視實際操作</h4>
+<p>
+                            透過動手製作累積縫紉技巧。
+                        </p>
+</div>
+</div>
+<div class="col-md-4">
+<div class="feature-box">
+<i class="fa-solid fa-lightbulb"></i>
+<h4>培養創作能力</h4>
+<p>
+                            從配色、布料到造型建立美感。
+                        </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="about-section" id="about">
+<div class="container">
+<div class="row align-items-center g-5">
+<div class="col-md-6">
+<img alt="縫紉品牌故事" class="about-img" loading="lazy" src="sewing006.jpg"/>
+</div>
+<div class="col-md-6">
+<p class="pink-text fw-bold">
+                        OUR STORY
+                    </p>
+<h2 class="fw-bold mb-4">
+<i class="fa-solid fa-heart pink-text"></i>
+                        讓每一塊布料，都成為生活的溫柔風景
+                    </h2>
+<p>
+                        針間時光是一間以縫紉工藝、
+                        服裝創作與生活美學為核心的設計學院。
+                    </p>
+<p>
+                        我們相信縫紉不只是技術，
+                        更是一種創造生活與表達自我的能力。
+                    </p>
+<p>
+                        無論你是零基礎的新手，
+                        或希望進一步學習服裝設計，
+                        都能找到適合自己的創作節奏。
+                    </p>
+<a class="btn btn-pink mt-3" href="#registration">
+<i class="fa-solid fa-arrow-right me-2"></i>
+                        開始我的手作旅程
+                    </a>
+</div>
+</div>
+</div>
+</section>
+
+<section id="achievements" style="background:#FFF0F5;">
+<div class="container">
+<p class="text-center pink-text fw-bold">
+            OUR ACHIEVEMENTS
+        </p>
+<h2 class="section-title">
+            用心教學・成就每一份創意
+        </h2>
+<div class="row g-4">
+<!-- 教學年資 -->
+<div class="col-6 col-lg-3">
+<div class="feature-box bg-white shadow-sm">
+<i class="fa-solid fa-award"></i>
+<h5>品牌教學年資</h5>
+<div class="display-5 fw-bold pink-text">
+<span class="counter01">6</span>
+<small class="fs-6">年</small>
+</div>
+</div>
+</div>
+<!-- 累積學員 -->
+<div class="col-6 col-lg-3">
+<div class="feature-box bg-white shadow-sm">
+<i class="fa-solid fa-users"></i>
+<h5>累積培育學員</h5>
+<div class="display-5 fw-bold pink-text">
+<span class="counter02">1200</span>
+<small class="fs-6">人</small>
+</div>
+</div>
+</div>
+<!-- 專業課程 -->
+<div class="col-6 col-lg-3">
+<div class="feature-box bg-white shadow-sm">
+<i class="fa-solid fa-scissors"></i>
+<h5>專業縫紉課程</h5>
+<div class="display-5 fw-bold pink-text">
+<span class="counter03">8</span>
+<small class="fs-6">門</small>
+</div>
+</div>
+</div>
+<!-- 滿意度 -->
+<div class="col-6 col-lg-3">
+<div class="feature-box bg-white shadow-sm">
+<i class="fa-solid fa-heart"></i>
+<h5>學員滿意度</h5>
+<div class="display-5 fw-bold pink-text">
+<span class="counter04">98</span>
+<small class="fs-6">%</small>
+</div>
+</div>
+</div>
+</div>
+<p class="text-center text-secondary small mt-4">
+            ※ 以上數據為課堂網站示範使用
+        </p>
+</div>
+</section>
+
+<section class="py-5" id="philosophy" style="background:#FFF5F8;">
+<div class="container">
+<p class="text-center pink-text fw-bold">
+            OUR PHILOSOPHY
+        </p>
+<h2 class="section-title text-center mb-5">
+            品牌經營理念
+        </h2>
+<!-- 第一組：左圖右文 -->
+<div class="row g-4 align-items-center mb-5">
+<!-- 左側圖片 -->
+<div class="col-md-6">
+<img alt="縫紉教室品牌理念" class="img-fluid w-100 rounded-4 shadow-sm" src="sewing002.jpg" style="height:380px; object-fit:cover;"/>
+</div>
+<!-- 右側文字 -->
+<div class="col-md-6 px-md-5">
+<p class="pink-text fw-bold">
+                    STITCH &amp; STORY
+                </p>
+<h2 class="fw-bold mb-4">
+                    一針一線<br/>
+                    縫製生活的美好
+                </h2>
+<p class="text-secondary lh-lg">
+                    我們相信，縫紉不只是一門技藝，
+                    更是一種生活態度。
+                    從選布、打版到縫製，
+                    讓每一份創意成為獨一無二的作品。
+                </p>
+<p class="pink-text fw-bold">
+<i class="fa-solid fa-heart me-2"></i>
+                    用心教學・專業傳承
+                </p>
+<p class="pink-text fw-bold">
+<i class="fa-solid fa-leaf me-2"></i>
+                    永續手作・珍惜資源
+                </p>
+<p class="pink-text fw-bold">
+<i class="fa-solid fa-star me-2"></i>
+                    自由創作・實現夢想
+                </p>
+</div>
+</div>
+<!-- 第二組：左文右圖 -->
+<div class="row g-4 align-items-center">
+<!-- 圖片：桌機在右側，手機在上方 -->
+<div class="col-md-6 order-md-2">
+<img alt="永續手作與布料再利用" class="img-fluid w-100 rounded-4 shadow-sm" src="sewing005.jpg" style="height:380px; object-fit:cover;"/>
+</div>
+<!-- 文字：桌機在左側 -->
+<div class="col-md-6 order-md-1 px-md-5">
+<p class="pink-text fw-bold">
+                    SUSTAINABLE CRAFT
+                </p>
+<h2 class="fw-bold mb-4">
+                    讓手作成為<br/>
+                    永續生活的起點
+                </h2>
+<p class="text-secondary lh-lg">
+                    透過舊衣改造、布料再利用與創意設計，
+                    讓每一塊布料重新展現價值，
+                    打造兼具美感與環境友善的生活。
+                </p>
+<p class="pink-text fw-bold">
+<i class="fa-solid fa-recycle me-2"></i>
+                    布料循環再利用
+                </p>
+<p class="pink-text fw-bold">
+<i class="fa-solid fa-earth-asia me-2"></i>
+                    實踐環境友善生活
+                </p>
+<p class="pink-text fw-bold">
+<i class="fa-solid fa-scissors me-2"></i>
+                    創造專屬手作價值
+                </p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="brandTimeline"><div class="container"><h2 class="section-title">品牌發展藍圖</h2><p class="text-center text-secondary">品牌規劃示意</p><div class="timeline"><div class="timeline-item wow animate__fadeInUp" data-wow-delay="0.00s" data-wow-duration="0.8s"><h4>01｜建立縫紉教學</h4><p>從基礎技法出發。</p></div><div class="timeline-item wow animate__fadeInUp" data-wow-delay="0.15s" data-wow-duration="0.8s"><h4>02｜拓展設計課程</h4><p>結合服裝與生活布藝。</p></div><div class="timeline-item wow animate__fadeInUp" data-wow-delay="0.30s" data-wow-duration="0.8s"><h4>03｜推動永續手作</h4><p>探索布料循環與創作。</p></div></div></div></section>
+
+<section class="py-5" id="teachers" style="background:#FFF5F8;">
+<div class="container">
+<p class="text-center pink-text fw-bold">
+            MEET OUR INSTRUCTORS
+        </p>
+<h2 class="section-title text-center">
+            專業師資・用心傳承
+        </h2>
+<p class="text-center text-secondary mb-5">
+            從基礎技法到專業設計，
+            陪伴每一位學員實現創意。
+        </p>
+<div class="row g-4">
+<!-- 第一位講師 -->
+<div class="col-md-4">
+<div class="teacher-card text-center bg-white p-4 rounded-4 shadow-sm h-100">
+<div class="teacher-avatar mx-auto">
+<i class="fa-solid fa-user-tie"></i>
+</div>
+<h3 class="fw-bold mt-4">
+                        林老師
+                    </h3>
+<p class="pink-text fw-bold">
+                        服裝設計講師
+                    </p>
+<hr/>
+<p class="text-secondary lh-lg">
+                        專注服裝設計、立體剪裁與專業打版，
+                        引導學員掌握服裝製作技巧。
+                    </p>
+<span class="badge bg-dark">
+                        服裝打版
+                    </span>
+<span class="badge bg-dark">
+                        立體剪裁
+                    </span>
+<div class="mt-4 pink-text fs-4">
+<i class="fa-brands fa-instagram me-3"></i>
+<i class="fa-brands fa-facebook"></i>
+</div>
+</div>
+</div>
+<!-- 第二位講師 -->
+<div class="col-md-4">
+<div class="teacher-card text-center bg-white p-4 rounded-4 shadow-sm h-100">
+<div class="teacher-avatar mx-auto">
+<i class="fa-solid fa-scissors"></i>
+</div>
+<h3 class="fw-bold mt-4">
+                        陳老師
+                    </h3>
+<p class="pink-text fw-bold">
+                        手作工藝講師
+                    </p>
+<hr/>
+<p class="text-secondary lh-lg">
+                        擅長拼布設計與手作包款，
+                        讓初學者也能享受縫紉的樂趣。
+                    </p>
+<span class="badge bg-dark">
+                        拼布設計
+                    </span>
+<span class="badge bg-dark">
+                        手作包款
+                    </span>
+<div class="mt-4 pink-text fs-4">
+<i class="fa-brands fa-instagram me-3"></i>
+<i class="fa-brands fa-facebook"></i>
+</div>
+</div>
+</div>
+<!-- 第三位講師 -->
+<div class="col-md-4">
+<div class="teacher-card text-center bg-white p-4 rounded-4 shadow-sm h-100">
+<div class="teacher-avatar mx-auto">
+<i class="fa-solid fa-leaf"></i>
+</div>
+<h3 class="fw-bold mt-4">
+                        黃老師
+                    </h3>
+<p class="pink-text fw-bold">
+                        永續設計講師
+                    </p>
+<hr/>
+<p class="text-secondary lh-lg">
+                        推廣舊衣改造與布料循環再利用，
+                        結合環境友善與手作美學。
+                    </p>
+<span class="badge bg-dark">
+                        舊衣改造
+                    </span>
+<span class="badge bg-dark">
+                        永續設計
+                    </span>
+<div class="mt-4 pink-text fs-4">
+<i class="fa-brands fa-instagram me-3"></i>
+<i class="fa-brands fa-facebook"></i>
+</div>
+</div>
+</div>
+</div>
+<p class="text-center text-secondary small mt-4">
+            ※ 師資資料為課堂網站示範使用。
+        </p>
+</div>
+</section>
+
+<section id="studio">
+<div class="container">
+<div class="row align-items-center g-5">
+<div class="col-md-6">
+<h2 class="fw-bold mb-4">
+<i class="fa-solid fa-store pink-text"></i>
+                        我們的縫紉工作室
+                    </h2>
+<p>
+                        在溫柔的空間裡，
+                        專心完成喜歡的事情。
+                    </p>
+<p>
+                        從挑選布料到完成作品，
+                        讓每段學習過程都成為值得珍藏的時光。
+                    </p>
+<a class="btn btn-pink" href="#registration">
+<i class="fa-solid fa-calendar-check"></i>
+                        預約課程諮詢
+                    </a>
+</div>
+<div class="col-md-6">
+<img alt="縫紉工作室" class="about-img" loading="lazy" src="sewing008.jpg"/>
+</div>
+</div>
+</div>
+</section>
+
+<section class="py-5" id="pricing" style="background:#FFF5F8;">
+<div class="container">
+<p class="text-center pink-text fw-bold">
+            COURSE PLANS
+        </p>
+<h2 class="section-title">
+            選擇專屬你的手作旅程
+        </h2>
+<p class="text-center text-secondary mb-5">
+            從初學入門到專業創作，
+            找到適合自己的學習方案。
+        </p>
+<div class="row g-4">
+<!-- 方案一：基礎入門 -->
+<div class="col-md-4">
+<div class="bg-white rounded-4 shadow-sm p-4 h-100" style="border:1px solid #F4AFC5;">
+<p class="pink-text fw-bold">
+                        BASIC
+                    </p>
+<h3 class="fw-bold">
+                        基礎入門
+                    </h3>
+<p class="text-secondary">
+                        適合零基礎初學者
+                    </p>
+<div class="display-5 pink-text fw-bold">
+<small class="fs-6">NT$</small>
+                        3,600
+                    </div>
+<p class="mt-3">
+                        課程時數：12 小時
+                    </p>
+<hr/>
+<p>
+<i class="fa-solid fa-check pink-text me-2"></i>
+                        基礎車縫技巧
+                    </p>
+<p>
+<i class="fa-solid fa-check pink-text me-2"></i>
+                        工具與布料認識
+                    </p>
+<p>
+<i class="fa-solid fa-check pink-text me-2"></i>
+                        完成基礎作品
+                    </p>
+<a class="btn btn-pink w-100 mt-4" href="#registration">
+                        立即諮詢
+                    </a>
+</div>
+</div>
+<!-- 方案二：專業進階 -->
+<div class="col-md-4">
+<div class="rounded-4 shadow p-4 text-white h-100" style="background:#292329;
+                            border:3px solid #F4AFC5;">
+<span class="badge mb-3" style="background:#F4AFC5;
+                                 color:#222222;">
+<i class="fa-solid fa-star me-1"></i>
+                        熱門推薦
+
+                    </span>
+<p style="color:#F4AFC5;">
+                        PROFESSIONAL
+                    </p>
+<h3 class="fw-bold">
+                        專業進階
+                    </h3>
+<p>適合具備基礎的學員</p>
+<div class="display-5 fw-bold" style="color:#F4AFC5;">
+<small class="fs-6">NT$</small>
+                        8,800
+
+                    </div>
+<p class="mt-3">
+                        課程時數：30 小時
+                    </p>
+<hr/>
+<p>
+<i class="fa-solid fa-check me-2" style="color:#F4AFC5;"></i>
+                        服裝打版設計
+                    </p>
+<p>
+<i class="fa-solid fa-check me-2" style="color:#F4AFC5;"></i>
+                        專業剪裁技巧
+                    </p>
+<p>
+<i class="fa-solid fa-check me-2" style="color:#F4AFC5;"></i>
+                        個別作品指導
+                    </p>
+<a class="btn btn-pink w-100 mt-4" href="#registration">
+                        立即諮詢
+                    </a>
+</div>
+</div>
+<!-- 方案三：設計職人 -->
+<div class="col-md-4">
+<div class="bg-white rounded-4 shadow-sm p-4 h-100" style="border:1px solid #F4AFC5;">
+<p class="pink-text fw-bold">
+                        MASTER
+                    </p>
+<h3 class="fw-bold">
+                        設計職人
+                    </h3>
+<p class="text-secondary">
+                        適合專業創作與職涯發展
+                    </p>
+<div class="display-5 pink-text fw-bold">
+<small class="fs-6">NT$</small>
+                        16,800
+                    </div>
+<p class="mt-3">
+                        課程時數：60 小時
+                    </p>
+<hr/>
+<p>
+<i class="fa-solid fa-check pink-text me-2"></i>
+                        進階服裝設計
+                    </p>
+<p>
+<i class="fa-solid fa-check pink-text me-2"></i>
+                        個人風格建立
+                    </p>
+<p>
+<i class="fa-solid fa-check pink-text me-2"></i>
+                        專屬作品集
+                    </p>
+<a class="btn btn-pink w-100 mt-4" href="#registration">
+                        立即諮詢
+                    </a>
+</div>
+</div>
+</div>
+<p class="text-center text-secondary small mt-4">
+            ※ 以上課程價格及時數為課堂網站示範資料。
+        </p>
+</div>
+</section>
+
+<section id="comparison"><div class="container"><h2 class="section-title">課程方案比較</h2><table class="table table-striped course-table"><thead><tr><th scope="col">方案</th><th scope="col">時數</th><th scope="col">費用</th></tr></thead><tbody><tr><td data-th="方案">基礎入門</td><td data-th="時數">12 小時</td><td data-th="費用">NT$ 3,600</td></tr><tr><td data-th="方案">專業進階</td><td data-th="時數">30 小時</td><td data-th="費用">NT$ 8,800</td></tr><tr><td data-th="方案">設計職人</td><td data-th="時數">60 小時</td><td data-th="費用">NT$ 16,800</td></tr></tbody></table><p class="small text-secondary">課堂示範資料</p></div></section>
+
+<section id="faq">
+<div class="container">
+<h2 class="section-title">
+<i class="fa-solid fa-circle-question pink-text"></i>
+                常見問題 FAQ
+            </h2>
+<div class="accordion" id="faqAccordion">
+<div class="accordion-item">
+<h3 class="accordion-header">
+<button class="accordion-button" data-bs-target="#faq1" data-bs-toggle="collapse">
+
+                            沒有縫紉基礎可以報名嗎？
+
+                        </button>
+</h3>
+<div class="accordion-collapse collapse show" data-bs-parent="#faqAccordion" id="faq1">
+<div class="accordion-body">
+                            可以，基礎班從工具認識開始。
+                        </div>
+</div>
+</div>
+<div class="accordion-item">
+<h3 class="accordion-header">
+<button class="accordion-button collapsed" data-bs-target="#faq2" data-bs-toggle="collapse">
+
+                            一定要自己準備縫紉機嗎？
+
+                        </button>
+</h3>
+<div class="accordion-collapse collapse" data-bs-parent="#faqAccordion" id="faq2">
+<div class="accordion-body">
+                            本示範網站尚未設定實際設備提供方式，
+                            正式招生前將公告材料與設備需求。
+                        </div>
+</div>
+</div>
+<div class="accordion-item">
+<h3 class="accordion-header">
+<button class="accordion-button collapsed" data-bs-target="#faq3" data-bs-toggle="collapse">
+
+                            課程結束可以帶走作品嗎？
+
+                        </button>
+</h3>
+<div class="accordion-collapse collapse" data-bs-parent="#faqAccordion" id="faq3">
+<div class="accordion-body">
+                            課程以完成個人作品為目標，
+                            實際作品依課程內容規劃。
+                        </div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="registration-section" id="registration">
+<div class="container">
+<h2 class="section-title">
+<i class="fa-solid fa-clipboard-list pink-text"></i>
+                縫紉課程意向調查
+            </h2>
+<p class="text-center mb-4">
+                本網站為前端課堂作品，
+                填寫資料僅供畫面預覽，不會傳送至伺服器。
+            </p>
+<div class="row justify-content-center">
+<div class="col-lg-9">
+<div class="form-panel">
+<div class="form-head">
+<h3 class="h4 mb-1">
+<i class="fa-solid fa-pen-to-square"></i>
+                                課程意向表
+                            </h3>
+<small>標示 * 為必填欄位</small>
+</div>
+<div class="form-body">
+<form id="courseForm" novalidate="">
+<h4 class="form-group-title">
+                                    01｜基本資料
+                                </h4>
+<div class="row g-3">
+<div class="col-md-6">
+<label class="form-label" for="username">
+<i class="fa-solid fa-user pink-text"></i>
+                                            姓名 *
+                                        </label>
+<input class="form-control" id="username" placeholder="請輸入1～6個字元" type="text"/>
+<div class="invalid-feedback">
+                                            姓名請輸入1～6個字元
+                                        </div>
+</div>
+<div class="col-md-6">
+<label class="form-label" for="nickname">
+<i class="fa-solid fa-id-badge pink-text"></i>
+                                            暱稱 *
+                                        </label>
+<input class="form-control" id="nickname" placeholder="請輸入2～8個字元" type="text"/>
+<div class="invalid-feedback">
+                                            暱稱請輸入2～8個字元
+                                        </div>
+</div>
+<div class="col-12">
+<label class="form-label" for="email">
+<i class="fa-solid fa-envelope pink-text"></i>
+                                            Email *
+                                        </label>
+<input class="form-control" id="email" maxlength="254" placeholder="example@gmail.com" type="email"/>
+<div class="invalid-feedback">
+                                            請輸入正確 Email
+                                        </div>
+</div>
+</div>
+<h4 class="form-group-title">
+                                    02｜課程需求
+                                </h4>
+<div class="mb-3">
+<label class="form-label" for="myclass">
+<i class="fa-solid fa-scissors pink-text"></i>
+                                        最有興趣的課程 *
+                                    </label>
+<input class="form-control" id="myclass" list="classList" placeholder="請選擇或輸入課程" type="text"/>
+<datalist id="classList">
+    <option value="縫紉入門基礎班"></option>
+    <option value="手作布包設計班"></option>
+    <option value="服裝打版基礎班"></option>
+    <option value="洋裝設計實作班"></option>
+    <option value="手工刺繡美學班"></option>
+    <option value="創意拼布設計班"></option>
+    <option value="生活布藝手作班"></option>
+    <option value="進階縫紉創作班"></option>
+</datalist>
+<div class="invalid-feedback">
+                                        請輸入2～12個字元
+                                    </div>
+</div>
+<div class="row g-3">
+<div class="col-md-6">
+<label class="form-label" for="classtime">
+<i class="fa-solid fa-clock pink-text"></i>
+                                            希望上課時段 *
+                                        </label>
+<select class="form-select" id="classtime">
+<option value="">請選擇</option>
+<option>平日上午</option>
+<option>平日下午</option>
+<option>平日晚上</option>
+<option>假日上午</option>
+<option>假日下午</option>
+<option>假日晚上</option>
+</select>
+<div class="invalid-feedback">
+                                            請選擇上課時段
+                                        </div>
+</div>
+<div class="col-md-6">
+<label class="form-label" for="classcity">
+<i class="fa-solid fa-location-dot pink-text"></i>
+                                            希望上課縣市 *
+                                        </label>
+<select class="form-select" id="classcity">
+<option value="">請選擇縣市</option>
+<option>臺北市</option>
+<option>新北市</option>
+<option>基隆市</option>
+<option>桃園市</option>
+<option>新竹市</option>
+<option>新竹縣</option>
+<option>苗栗縣</option>
+<option>臺中市</option>
+<option>彰化縣</option>
+<option>南投縣</option>
+<option>雲林縣</option>
+<option>嘉義市</option>
+<option>嘉義縣</option>
+<option>臺南市</option>
+<option>高雄市</option>
+<option>屏東縣</option>
+<option>宜蘭縣</option>
+<option>花蓮縣</option>
+<option>臺東縣</option>
+<option>澎湖縣</option>
+<option>金門縣</option>
+<option>連江縣</option>
+</select>
+<div class="invalid-feedback">
+                                            請選擇縣市
+                                        </div>
+</div>
+</div>
+<h4 class="form-group-title">
+                                    03｜學習偏好
+                                </h4>
+<!-- Checkbox -->
+<div class="mb-4">
+<label class="form-label">
+                                        希望學習的技能（可複選）*
+                                    </label>
+<div class="form-check">
+<input class="form-check-input chk_resource" id="resource01" type="checkbox" value="手縫基礎"/>
+<label class="form-check-label" for="resource01">
+                                            手縫基礎
+                                        </label>
+</div>
+<div class="form-check">
+<input class="form-check-input chk_resource" id="resource02" type="checkbox" value="縫紉機操作"/>
+<label class="form-check-label" for="resource02">
+                                            縫紉機操作
+                                        </label>
+</div>
+<div class="form-check">
+<input class="form-check-input chk_resource" id="resource03" type="checkbox" value="服裝打版"/>
+<label class="form-check-label" for="resource03">
+                                            服裝打版
+                                        </label>
+</div>
+<div class="form-check">
+<input class="form-check-input chk_resource" id="resource04" type="checkbox" value="布作設計"/>
+<label class="form-check-label" for="resource04">
+                                            布作設計
+                                        </label>
+</div>
+<div class="small text-danger mt-2" id="resource_message">
+                                        至少選擇一項技能
+                                    </div>
+</div>
+<!-- 資訊來源 -->
+<div class="mb-4">
+<label class="form-label">
+                                        如何知道針間時光（可複選）*
+                                    </label>
+<div class="form-check">
+<input class="form-check-input chk_news" id="news01" type="checkbox" value="Facebook"/>
+<label class="form-check-label" for="news01">
+                                            Facebook
+                                        </label>
+</div>
+<div class="form-check">
+<input class="form-check-input chk_news" id="news02" type="checkbox" value="Instagram"/>
+<label class="form-check-label" for="news02">
+                                            Instagram
+                                        </label>
+</div>
+<div class="form-check">
+<input class="form-check-input chk_news" id="news03" type="checkbox" value="Google搜尋"/>
+<label class="form-check-label" for="news03">
+                                            Google搜尋
+                                        </label>
+</div>
+<div class="form-check">
+<input class="form-check-input chk_news" id="news04" type="checkbox" value="親友推薦"/>
+<label class="form-check-label" for="news04">
+                                            親友推薦
+                                        </label>
+</div>
+<div class="small text-danger mt-2" id="news_message">
+                                        至少選擇一項資訊來源
+                                    </div>
+</div>
+<!-- Radio -->
+<div class="mb-4">
+<label class="form-label d-block">
+                                        目前就業狀態（單選）*
+                                    </label>
+<div class="form-check form-check-inline">
+<input class="form-check-input radio_job" id="job01" name="job" type="radio" value="在職中"/>
+<label class="form-check-label" for="job01">
+                                            在職中
+                                        </label>
+</div>
+<div class="form-check form-check-inline">
+<input class="form-check-input radio_job" id="job02" name="job" type="radio" value="待業中"/>
+<label class="form-check-label" for="job02">
+                                            待業中
+                                        </label>
+</div>
+<div class="form-check form-check-inline">
+<input class="form-check-input radio_job" id="job03" name="job" type="radio" value="學生"/>
+<label class="form-check-label" for="job03">
+                                            學生
+                                        </label>
+</div>
+<div class="form-check form-check-inline">
+<input class="form-check-input radio_job" id="job04" name="job" type="radio" value="其它"/>
+<label class="form-check-label" for="job04">
+                                            其它
+                                        </label>
+</div>
+<div class="small text-danger mt-2" id="job_message">
+                                        請選擇就業狀態
+                                    </div>
+</div>
+<!-- Switch -->
+<div class="mb-4">
+<label class="form-label d-block">
+                                        是否願意接收最新課程通知？
+                                    </label>
+<div class="form-check form-switch">
+<input class="form-check-input" id="news_switch" type="checkbox"/>
+<label class="form-check-label" for="news_switch" id="news_switch_label">
+                                            不願意
+                                        </label>
+</div>
+</div>
+<!-- Range -->
+<div class="mb-4">
+<label class="form-label" for="study_range">
+
+                                        每週預計學習時數：
+                                        <span id="study_range_text">5</span>
+                                        小時
+
+                                    </label>
+<input class="form-range" id="study_range" max="20" min="1" type="range" value="5"/>
+</div>
+<!-- 操作按鈕 -->
+<div class="d-flex flex-wrap gap-3 justify-content-end">
+<button class="btn btn-outline-secondary" id="cancel_btn" type="button">
+<i class="fa-solid fa-rotate-left"></i>
+                                        取消／重設
+                                    </button>
+<button class="btn btn-pink" id="ok_btn" type="button">
+<i class="fa-solid fa-circle-check"></i>
+                                        確認填寫資料
+                                    </button>
+</div>
+</form>
+</div>
+</div>
+<!-- 表單確認結果 -->
+<div aria-live="polite" class="form-panel mt-4 d-none" id="message">
+<div class="form-head">
+<h4 class="mb-0">
+<i class="fa-solid fa-clipboard-check"></i>
+                                課程意向確認結果
+                            </h4>
+</div>
+<div class="form-body" id="showmessage">
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="py-5" id="location" style="background:#FFF5F8;">
+<div class="container">
+<p class="text-center pink-text fw-bold">
+            VISIT OUR STUDIO
+        </p>
+<h2 class="section-title text-center">
+            探索針間時光・走進手作生活
+        </h2>
+<p class="text-center text-secondary mb-5">
+            在溫暖舒適的學習空間，
+            開啟屬於自己的縫紉旅程。
+        </p>
+<div class="row g-4 align-items-stretch">
+<!-- 左側教室資訊 -->
+<div class="col-md-5">
+<div class="bg-white p-4 rounded-4 shadow-sm h-100">
+<h3 class="pink-text fw-bold mb-4">
+                        教室資訊
+                    </h3>
+<p class="fw-bold">
+<i class="fa-solid fa-location-dot pink-text me-2"></i>
+
+                        教室位置
+
+                    </p>
+<p class="text-secondary">
+                        台中市西區（示範地區）
+                    </p>
+<hr/>
+<p class="fw-bold">
+<i class="fa-solid fa-clock pink-text me-2"></i>
+
+                        營業時間
+
+                    </p>
+<p class="text-secondary">
+                        週一至週六<br/>
+                        09:00－18:00
+                    </p>
+<hr/>
+<p class="fw-bold">
+<i class="fa-solid fa-calendar-check pink-text me-2"></i>
+
+                        課程預約
+
+                    </p>
+<p class="text-secondary">
+                        採預約制課程諮詢
+                    </p>
+<a class="btn btn-pink w-100 mt-3" href="#registration">
+
+                        預約課程諮詢
+
+                    </a>
+</div>
+</div>
+<!-- 右側 Google Maps -->
+<div class="col-md-7">
+<div class="rounded-4 overflow-hidden shadow-sm">
+<iframe allowfullscreen="" height="450" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=台中市西區&amp;t=&amp;z=14&amp;ie=UTF8&amp;iwloc=&amp;output=embed" style="border:0;" title="台中市西區示範地圖" width="100%">
+</iframe>
+</div>
+</div>
+</div>
+<p class="text-center text-secondary small mt-4">
+            ※ 教室位置及營業時間為課堂網站示範資料。
+        </p>
+</div>
+</section>
+
+<section class="py-5" id="consultation" style="background:#FFF5F8;">
+<div class="container">
+<p class="text-center pink-text fw-bold">
+            COURSE CONSULTATION
+        </p>
+<h2 class="section-title text-center mb-5">
+            預約專屬手作課程
+        </h2>
+<div class="row justify-content-center">
+<div class="col-lg-8">
+<form class="bg-white rounded-4 shadow p-4 p-md-5" id="consultationForm">
+<div class="row g-3">
+<!-- 學員姓名 -->
+<div class="col-md-6">
+<label class="form-label">
+                                學員姓名
+                            </label>
+<input class="form-control" placeholder="請輸入姓名" required="" type="text"/>
+</div>
+<!-- 聯絡電話 -->
+<div class="col-md-6">
+<label class="form-label">
+                                聯絡電話
+                            </label>
+<input class="form-control" placeholder="請輸入電話" required="" type="tel"/>
+</div>
+<!-- 報名人數 -->
+<div class="col-md-6">
+<label class="form-label">
+                                報名人數
+                            </label>
+<input class="form-control" max="50" min="1" required="" type="number" value="1"/>
+</div>
+<!-- 課程選擇 -->
+<div class="col-md-6">
+<label class="form-label">
+                                課程選擇
+                            </label>
+<select class="form-select" required="">
+<option value="">請選擇課程</option>
+<option>基礎縫紉課程</option>
+<option>服裝打版設計</option>
+<option>手作包款課程</option>
+<option>舊衣改造課程</option>
+</select>
+</div>
+<!-- 縣市 -->
+<div class="col-md-4">
+<label class="form-label" for="s09-select-city">
+                                居住縣市
+                            </label>
+<select class="form-select" id="s09-select-city" required="">
+<option value="">
+                                    請選擇縣市
+                                </option>
+</select>
+</div>
+<!-- 行政區 -->
+<div class="col-md-4">
+<label class="form-label" for="s09-select-area">
+                                行政區
+                            </label>
+<select class="form-select" id="s09-select-area" required="">
+<option value="">
+                                    請先選擇縣市
+                                </option>
+</select>
+</div>
+<!-- 郵遞區號 -->
+<div class="col-md-4">
+<label class="form-label" for="s09-zipcode">
+                                郵遞區號
+                            </label>
+<input class="form-control" id="s09-zipcode" placeholder="自動帶入" readonly="" type="text"/>
+</div>
+<!-- 操作按鈕 -->
+<div class="col-12 text-center mt-4">
+<button class="btn btn-outline-secondary px-4 me-2" type="reset">
+
+                                取消
+
+                            </button>
+<button class="btn btn-pink px-4" type="submit">
+
+                                確認預約
+
+                            </button>
+</div>
+</div>
+</form>
+</div>
+</div>
+</div>
+</section>
+
+<section class="py-5" id="recruitment" style="background:#FFF9F5;">
+<!-- 招募標題 -->
+<div class="container text-center mb-5">
+<p class="pink-text fw-bold">
+            JOIN OUR TEAM
+        </p>
+<h2 class="section-title">
+            加入我們・共創手作未來
+        </h2>
+<p class="text-secondary">
+            讓熱愛縫紉與設計的你，
+            與我們一起傳遞手作的美好。
+        </p>
+</div>
+<!-- 人才招募卡片 -->
+<div class="container-fluid">
+<div class="row g-0">
+<!-- 職缺一 -->
+<div class="col-md-6 p-4 p-lg-5" style="
+                    background-image:
+                    linear-gradient(#00000066,#00000066),
+                    url('sewing003.jpg');
+                    background-size:cover;
+                    background-position:center;
+                 ">
+<div class="p-4 rounded-4 text-white h-100 shadow" style="
+                        background:rgba(34,25,32,0.92);
+                        border-top:4px solid #F4AFC5;
+                     ">
+<span class="badge mb-4" style="background:#F4AFC5;color:#222;">
+<i class="fa-solid fa-briefcase me-1"></i>
+                        熱門職缺
+
+                    </span>
+<p style="color:#F4AFC5;">
+                        SEWING INSTRUCTOR
+                    </p>
+<h2 class="fw-bold mb-4">
+                        專業縫紉講師
+                    </h2>
+<p class="lh-lg">
+                        傳承縫紉工藝與設計美學，
+                        陪伴學員完成專屬作品。
+                    </p>
+<hr/>
+<p>
+<i class="fa-solid fa-circle-check pink-text me-2"></i>
+                        工作內容：專業縫紉課程教學
+                    </p>
+<hr/>
+<p>
+<i class="fa-solid fa-circle-check pink-text me-2"></i>
+                        薪資待遇：月薪45,000～60,000元
+                    </p>
+<hr/>
+<p>
+<i class="fa-solid fa-circle-check pink-text me-2"></i>
+                        學歷要求：專科以上
+                    </p>
+<hr/>
+<p>
+<i class="fa-solid fa-circle-check pink-text me-2"></i>
+                        工作經驗：相關經驗3年以上
+                    </p>
+<div class="my-4">
+<span class="badge rounded-pill border border-light">
+                            全職工作
+                        </span>
+<span class="badge rounded-pill border border-light">
+                            專業教學
+                        </span>
+<span class="badge rounded-pill border border-light">
+                            人才培育
+                        </span>
+</div>
+<button class="btn btn-pink" onclick="alert('專業縫紉講師｜應徵功能示範')" type="button">
+
+                        立即應徵
+                        <i class="fa-solid fa-arrow-right ms-2"></i>
+</button>
+</div>
+</div>
+<!-- 職缺二 -->
+<div class="col-md-6 p-4 p-lg-5" style="
+                    background-image:
+                    linear-gradient(#00000066,#00000066),
+                    url('sewing008.jpg');
+                    background-size:cover;
+                    background-position:center;
+                 ">
+<div class="p-4 rounded-4 text-white h-100 shadow" style="
+                        background:rgba(34,25,32,0.92);
+                        border-top:4px solid #F4AFC5;
+                     ">
+<span class="badge mb-4" style="background:#F4AFC5;color:#222;">
+<i class="fa-solid fa-briefcase me-1"></i>
+                        熱門職缺
+
+                    </span>
+<p style="color:#F4AFC5;">
+                        STUDIO COORDINATOR
+                    </p>
+<h2 class="fw-bold mb-4">
+                        課程行政專員
+                    </h2>
+<p class="lh-lg">
+                        協助課程規劃與學員服務，
+                        打造溫暖專業的學習環境。
+                    </p>
+<hr/>
+<p>
+<i class="fa-solid fa-circle-check pink-text me-2"></i>
+                        工作內容：課程行政與學員服務
+                    </p>
+<hr/>
+<p>
+<i class="fa-solid fa-circle-check pink-text me-2"></i>
+                        薪資待遇：月薪32,000～42,000元
+                    </p>
+<hr/>
+<p>
+<i class="fa-solid fa-circle-check pink-text me-2"></i>
+                        學歷要求：專科以上
+                    </p>
+<hr/>
+<p>
+<i class="fa-solid fa-circle-check pink-text me-2"></i>
+                        工作經驗：相關經驗1年以上
+                    </p>
+<div class="my-4">
+<span class="badge rounded-pill border border-light">
+                            全職工作
+                        </span>
+<span class="badge rounded-pill border border-light">
+                            職涯發展
+                        </span>
+<span class="badge rounded-pill border border-light">
+                            課程管理
+                        </span>
+</div>
+<button class="btn btn-pink" onclick="alert('課程行政專員｜應徵功能示範')" type="button">
+
+                        立即應徵
+                        <i class="fa-solid fa-arrow-right ms-2"></i>
+</button>
+</div>
+</div>
+</div>
+</div>
+<p class="text-center text-secondary small mt-4">
+        ※ 以上職缺與薪資為課堂網站示範資料。
+    </p>
+</section>
+
+<footer id="contact">
+<div class="container">
+<div class="row g-4">
+<div class="col-md-6">
+<h3>
+<i class="fa-solid fa-scissors pink-text"></i>
+                        針間時光
+                    </h3>
+<p>
+                        STITCH &amp; STORY · SEWING ATELIER
+                    </p>
+<p>
+                        一針一線，縫出屬於自己的生活美學。
+                    </p>
+</div>
+<div class="col-md-3">
+<h5>網站導覽</h5>
+<p><a href="#home">首頁</a></p>
+<p><a href="#courses">縫紉課程</a></p>
+<p><a href="#gallery">作品展示</a></p>
+<p><a href="#registration">課程諮詢</a></p>
+</div>
+<div class="col-md-3">
+<h5>社群媒體</h5>
+<div class="d-flex gap-3 fs-4">
+<a aria-label="Facebook" href="https://www.facebook.com/" rel="noopener noreferrer" target="_blank">
+<i class="fa-brands fa-facebook"></i>
+</a>
+<a aria-label="Instagram" href="https://www.instagram.com/" rel="noopener noreferrer" target="_blank">
+<i class="fa-brands fa-instagram"></i>
+</a>
+<a aria-label="LINE" href="https://line.me/" rel="noopener noreferrer" target="_blank">
+<i class="fa-brands fa-line"></i>
+</a>
+<a aria-label="YouTube" href="https://www.youtube.com/" rel="noopener noreferrer" target="_blank">
+<i class="fa-brands fa-youtube"></i>
+</a>
+</div>
+</div>
+</div>
+<hr/>
+<p class="text-center small mb-0">
+                © 2026 針間時光 STITCH &amp; STORY
+                ｜前端網頁設計課堂作品
+                ｜虛構品牌示範網站
+            </p>
+</div>
+</footer>
+<!-- =====================================
+         SECTION 15 註冊 Modal
+    ====================================== -->
+<div --="" 15="" <!--="" class="modal fade" modal="" section="" 會員註冊="">
+<div aria-hidden="true" aria-labelledby="registerTitle" class="modal fade" data-bs-backdrop="static" data-bs-keyboard="false" id="registerModal" tabindex="-1">
+<div class="modal-dialog modal-lg modal-dialog-centered">
+<div class="modal-content">
+<!-- 視窗標題 -->
+<div class="modal-header bg-dark text-white">
+<h5 class="modal-title" id="registerTitle">
+<i class="fa-solid fa-user-plus me-2" style="color:#F4AFC5;"></i>
+                    針間時光｜會員註冊
+                </h5>
+<button aria-label="關閉" class="btn-close btn-close-white" data-bs-dismiss="modal" type="button">
+</button>
+</div>
+<form id="registerForm">
+<div class="modal-body p-4">
+<div class="row g-4">
+<!-- 左側會員資料 -->
+<div class="col-md-6">
+<h5 class="pink-text fw-bold mb-4">
+                                會員基本資料
+                            </h5>
+<div class="mb-3">
+<label class="form-label" for="regName">
+                                    姓名
+                                </label>
+<input class="form-control" id="regName" placeholder="請輸入姓名" required="" type="text"/>
+</div>
+<div class="mb-3">
+<label class="form-label" for="regEmail">
+                                    Email
+                                </label>
+<input class="form-control" id="regEmail" placeholder="請輸入電子郵件" required="" type="email"/>
+</div>
+<div class="mb-3">
+<label class="form-label" for="regPassword">
+                                    密碼
+                                </label>
+<input class="form-control" id="regPassword" minlength="8" placeholder="至少8個字元" required="" type="password"/>
+</div>
+</div>
+<!-- 右側會員守則 -->
+<div class="col-md-6">
+<div class="p-4 rounded-3 h-100" style="background:#FFF0F5;">
+<h5 class="pink-text fw-bold mb-3">
+<i class="fa-solid fa-book-open me-2"></i>
+                                    會員守則
+
+                                </h5>
+<p>01. 請提供正確的會員資料。</p>
+<p>02. 尊重講師及其他學員。</p>
+<p>03. 愛護教室設備與工具。</p>
+<p>04. 尊重課程內容及著作權。</p>
+<p>05. 遵守教室安全與使用規範。</p>
+<hr/>
+<!-- 同意 Switch -->
+<div class="form-check form-switch">
+<input class="form-check-input" id="registerAgree" required="" role="switch" type="checkbox"/>
+<label class="form-check-label" for="registerAgree" id="registerAgreeLabel">
+
+                                        尚未同意會員守則
+
+                                    </label>
+</div>
+</div>
+</div>
+</div>
+<p class="small text-secondary mt-3 mb-0">
+                        本表單為課堂示範，不會建立或儲存帳號。
+                    </p>
+</div>
+<!-- 下方操作按鈕 -->
+<div class="modal-footer">
+<button class="btn btn-outline-secondary" data-bs-dismiss="modal" type="button">
+
+                        取消
+
+                    </button>
+<button class="btn btn-pink" disabled="" id="registerSubmit" type="submit">
+<i class="fa-solid fa-circle-check me-2"></i>
+                        確認註冊
+
+                    </button>
+</div>
+</form>
+</div>
+</div>
+</div>
+</div>
+<!-- =====================================
+         SECTION 16 登入 Modal
+    ====================================== -->
+<div aria-hidden="true" aria-labelledby="loginTitle" class="modal fade" id="loginModal" tabindex="-1">
+<div class="modal-dialog modal-dialog-centered">
+<div class="modal-content">
+<div class="modal-header">
+<h5 class="modal-title" id="loginTitle">
+<i class="fa-solid fa-right-to-bracket pink-text"></i>
+                        會員登入示範
+                    </h5>
+<button aria-label="關閉" class="btn-close" data-bs-dismiss="modal" type="button">
+</button>
+</div>
+<div class="modal-body">
+<form id="loginForm">
+<div class="mb-3">
+<label class="form-label" for="loginEmail">
+                                Email
+                            </label>
+<input class="form-control" id="loginEmail" required="" type="email"/>
+</div>
+<div class="mb-3">
+<label class="form-label" for="loginPassword">
+                                密碼
+                            </label>
+<input class="form-control" id="loginPassword" required="" type="password"/>
+</div>
+<p class="small text-secondary">
+                            示範畫面，尚未連接會員驗證系統。
+                        </p>
+<button class="btn btn-pink w-100" type="submit">
+                            登入示範
+                        </button>
+</form>
+</div>
+</div>
+</div>
+</div>
+<!-- Bootstrap JavaScript -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<!-- jQuery -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<!-- SweetAlert2 -->
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script>
+        "use strict";
+
+        // =====================================
+        // 01 DOM 載入完成
+        // =====================================
+        $(function () {
+
+            // 共用文字欄位驗證
+            function fieldCheck(selector, valid) {
+                $(selector)
+                    .toggleClass("is-valid", valid)
+                    .toggleClass("is-invalid", !valid);
+
+                return valid;
+            }
+
+            // =====================================
+            // 02 姓名驗證 1～6 字元
+            // =====================================
+            $("#username").on("input", function () {
+
+                const n = $(this).val().trim().length;
+
+                fieldCheck(this, n >= 1 && n <= 6);
+            });
+
+            // =====================================
+            // 03 暱稱驗證 2～8 字元
+            // =====================================
+            $("#nickname").on("input", function () {
+
+                const n = $(this).val().trim().length;
+
+                fieldCheck(this, n >= 2 && n <= 8);
+            });
+
+            // =====================================
+            // 04 Email 驗證
+            // =====================================
+            $("#email").on("input", function () {
+
+                const s = $(this).val().trim();
+                const pattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+                fieldCheck(
+                    this,
+                    s.length <= 254 && pattern.test(s)
+                );
+            });
+
+            // =====================================
+            // 05 課程名稱驗證
+            // =====================================
+            $("#myclass").on("input", function () {
+
+                const n = $(this).val().trim().length;
+
+                fieldCheck(this, n >= 2 && n <= 12);
+            });
+
+            // =====================================
+            // 06 下拉選單驗證
+            // =====================================
+            $("#classtime, #classcity").on("change", function () {
+
+                fieldCheck(this, !!$(this).val());
+            });
+
+            // =====================================
+            // 07 Checkbox / Radio 驗證
+            // =====================================
+            function groupCheck(selector, message, errorText) {
+
+                const valid = $(selector + ":checked").length > 0;
+
+                $(message)
+                    .toggleClass("text-success", valid)
+                    .toggleClass("text-danger", !valid)
+                    .text(valid ? "已完成選擇" : errorText);
+
+                return valid;
+            }
+
+            $(".chk_resource").on("change", function () {
+
+                groupCheck(
+                    ".chk_resource",
+                    "#resource_message",
+                    "至少選擇一項技能"
+                );
+            });
+
+            $(".chk_news").on("change", function () {
+
+                groupCheck(
+                    ".chk_news",
+                    "#news_message",
+                    "至少選擇一項資訊來源"
+                );
+            });
+
+            $(".radio_job").on("change", function () {
+
+                groupCheck(
+                    ".radio_job",
+                    "#job_message",
+                    "請選擇就業狀態"
+                );
+            });
+
+            // =====================================
+            // 08 Switch
+            // =====================================
+            $("#news_switch").on("change", function () {
+
+                $("#news_switch_label").text(
+                    $(this).is(":checked")
+                        ? "願意"
+                        : "不願意"
+                );
+            });
+
+            // =====================================
+            // 09 Range
+            // =====================================
+            $("#study_range").on("input", function () {
+
+                $("#study_range_text").text($(this).val());
+            });
+
+            // =====================================
+            // 10 重設表單
+            // =====================================
+            $("#cancel_btn").on("click", function () {
+
+                $("#courseForm")[0].reset();
+
+                $("#courseForm .is-valid, #courseForm .is-invalid")
+                    .removeClass("is-valid is-invalid");
+
+                $("#news_switch_label").text("不願意");
+                $("#study_range_text").text("5");
+
+                $(".chk_resource").trigger("change");
+                $(".chk_news").trigger("change");
+                $(".radio_job").trigger("change");
+
+                $("#message").addClass("d-none");
+                $("#showmessage").empty();
+            });
+
+            // =====================================
+            // 11 確認表單
+            // =====================================
+            $("#ok_btn").on("click", function () {
+
+                // 重新檢查所有欄位
+                $("#username, #nickname, #email, #myclass")
+                    .trigger("input");
+
+                $("#classtime, #classcity")
+                    .trigger("change");
+
+                $(".chk_resource").trigger("change");
+                $(".chk_news").trigger("change");
+                $(".radio_job").trigger("change");
+
+                // 文字及下拉選單
+                const fields = [
+                    "#username",
+                    "#nickname",
+                    "#email",
+                    "#myclass",
+                    "#classtime",
+                    "#classcity"
+                ];
+
+                const fieldsValid = fields.every(
+                    selector => $(selector).hasClass("is-valid")
+                );
+
+                // Checkbox 與 Radio
+                const resourceValid =
+                    $(".chk_resource:checked").length > 0;
+
+                const newsValid =
+                    $(".chk_news:checked").length > 0;
+
+                const jobValid =
+                    $(".radio_job:checked").length > 0;
+
+                // 九項條件全部通過
+                if (!(
+                    fieldsValid &&
+                    resourceValid &&
+                    newsValid &&
+                    jobValid
+                )) {
+
+                    Swal.fire({
+                        icon: "warning",
+                        title: "請檢查表單",
+                        text: "請填妥所有必填欄位。",
+                        confirmButtonColor: "#B85C7B"
+                    });
+
+                    return;
+                }
+
+                // =====================================
+                // 12 建立安全的確認結果
+                // 使用 text()，避免將輸入當成 HTML
+                // =====================================
+                const data = [
+                    ["姓名", $("#username").val().trim()],
+                    ["暱稱", $("#nickname").val().trim()],
+                    ["Email", $("#email").val().trim()],
+                    ["課程", $("#myclass").val().trim()],
+                    ["時段", $("#classtime").val()],
+                    ["縣市", $("#classcity").val()],
+                    [
+                        "學習技能",
+                        $(".chk_resource:checked")
+                            .map(function () {
+                                return this.value;
+                            })
+                            .get()
+                            .join("、")
+                    ],
+                    [
+                        "資訊來源",
+                        $(".chk_news:checked")
+                            .map(function () {
+                                return this.value;
+                            })
+                            .get()
+                            .join("、")
+                    ],
+                    [
+                        "就業狀態",
+                        $(".radio_job:checked").val()
+                    ],
+                    [
+                        "課程通知",
+                        $("#news_switch").is(":checked")
+                            ? "願意"
+                            : "不願意"
+                    ],
+                    [
+                        "每週學習時數",
+                        $("#study_range").val() + " 小時"
+                    ]
+                ];
+
+                $("#showmessage").empty();
+
+                data.forEach(function (item) {
+
+                    const row = $("<div>")
+                        .addClass("border-bottom py-2");
+
+                    $("<strong>")
+                        .text(item[0] + "：")
+                        .appendTo(row);
+
+                    $("<span>")
+                        .text(item[1])
+                        .appendTo(row);
+
+                    $("#showmessage").append(row);
+                });
+
+                $("#message").removeClass("d-none");
+
+                document.getElementById("message")
+                    .scrollIntoView({
+                        behavior: "smooth",
+                        block: "center"
+                    });
+
+                Swal.fire({
+                    icon: "success",
+                    title: "表單驗證成功",
+                    text: "已產生課程意向預覽，資料不會送出。",
+                    confirmButtonColor: "#B85C7B"
+                });
+            });
+
+            // =====================================
+            // 13 註冊示範
+            // =====================================
+            $("#registerForm").on("submit", function (e) {
+
+                e.preventDefault();
+
+                if (!this.checkValidity()) {
+                    this.reportValidity();
+                    return;
+                }
+
+                Swal.fire({
+                    icon: "info",
+                    title: "註冊示範",
+                    text: "目前尚未連接資料庫，未建立會員帳號。",
+                    confirmButtonColor: "#B85C7B"
+                });
+            });
+
+            // =====================================
+            // 14 登入示範
+            // =====================================
+            $("#loginForm").on("submit", function (e) {
+
+                e.preventDefault();
+
+                if (!this.checkValidity()) {
+                    this.reportValidity();
+                    return;
+                }
+
+                Swal.fire({
+                    icon: "info",
+                    title: "登入示範",
+                    text: "尚未連接會員驗證系統，沒有實際登入。",
+                    confirmButtonColor: "#B85C7B"
+                });
+            });
+
+        });
+    </script>
+<!-- S04 CounterUp 數字動畫套件 -->
+<script src="https://unpkg.com/counterup2@2.0.2/dist/index.js"></script>
+<script>
+
+    $(function () {
+
+        // 取得 CounterUp2 功能
+        const counterUp = window.counterUp?.default;
+        if (typeof counterUp !== "function") return;
+
+        // 當數字進入瀏覽器可視範圍
+        const callback = entries => {
+
+            entries.forEach(entry => {
+
+                const el = entry.target;
+
+                // 確認元素可見，而且尚未播放動畫
+                if (entry.isIntersecting &&
+                    !el.classList.contains('is-visible')) {
+
+                    counterUp(el, {
+
+                        // 動畫時間：5秒
+                        duration: 5000,
+
+                        // 更新間隔：16毫秒
+                        delay: 16
+
+                    });
+
+                    // 標記已經播放
+                    el.classList.add('is-visible');
+
+                }
+
+            });
+
+        };
+
+        // 建立畫面監聽器
+        const IO = new IntersectionObserver(callback, {
+            threshold: 1
+        });
+
+        // 監聽四個數字
+        const el01 = document.querySelector('.counter01');
+        if (el01) IO.observe(el01);
+
+        const el02 = document.querySelector('.counter02');
+        if (el02) IO.observe(el02);
+
+        const el03 = document.querySelector('.counter03');
+        if (el03) IO.observe(el03);
+
+        const el04 = document.querySelector('.counter04');
+        if (el04) IO.observe(el04);
+
+    });
+
+</script>
+<!-- S02 會員守則 Switch 控制 -->
+<script>
+
+    $(function () {
+
+        $("#registerAgree").change(function () {
+
+            // 判斷是否同意會員守則
+            if ($(this).is(":checked")) {
+
+                $("#registerAgreeLabel")
+                    .text("我同意會員守則");
+
+                $("#registerSubmit")
+                    .prop("disabled", false);
+
+            } else {
+
+                $("#registerAgreeLabel")
+                    .text("尚未同意會員守則");
+
+                $("#registerSubmit")
+                    .prop("disabled", true);
+
+            }
+
+        });
+
+        // 每次重新開啟註冊視窗時重設
+        $("#registerModal").on("show.bs.modal", function () {
+
+            $("#registerAgree")
+                .prop("checked", false)
+                .trigger("change");
+
+        });
+
+    });
+
+</script>
+<!-- S09 AJAX JSON 縣市行政區連動 -->
+<script>
+
+$(function () {
+
+    // 儲存縣市 JSON 資料
+    let cityData = [];
+
+    // AJAX 讀取 JSON 檔案
+    $.ajax({
+
+        url: "js/CityCountyData.json",
+
+        type: "GET",
+
+        dataType: "json",
+
+        success: function (data) {
+
+            cityData = data;
+
+            // 清空縣市選單
+            $("#s09-select-city").empty();
+
+            $("#s09-select-city").append(
+                '<option value="">請選擇縣市</option>'
+            );
+
+            // 逐筆產生縣市選項
+            $.each(data, function (index, item) {
+
+                $("#s09-select-city").append(
+                    $("<option>", {
+                        value: index,
+                        text: item.CityName
+                    })
+                );
+
+            });
+
+            console.log("縣市資料載入成功");
+
+        },
+
+        error: function () {
+
+            console.error("縣市資料載入失敗：請確認 js/CityCountyData.json 已上傳，且使用 HTTP 網址。");
+            $("#s09-select-city").empty().append(new Option("縣市資料尚未載入", ""));
+
+        }
+
+    });
+
+
+    // 縣市選擇改變
+    $("#s09-select-city").change(function () {
+
+        let cityIndex = $(this).val();
+
+        // 清空行政區與郵遞區號
+        $("#s09-select-area").empty();
+
+        $("#s09-zipcode").val("");
+
+        $("#s09-select-area").append(
+            '<option value="">請選擇行政區</option>'
+        );
+
+        if (cityIndex === "") {
+
+            return;
+
+        }
+
+        // 取得該縣市的行政區資料
+        let areas = cityData[cityIndex].AreaList;
+
+        // 動態產生行政區選項
+        $.each(areas, function (index, item) {
+
+            $("#s09-select-area").append(
+                $("<option>", {
+                    value: item.ZipCode,
+                    text: item.AreaName
+                })
+            );
+
+        });
+
+    });
+
+
+    // 行政區選擇改變
+    $("#s09-select-area").change(function () {
+
+        // 自動帶入郵遞區號
+        $("#s09-zipcode").val($(this).val());
+
+    });
+
+
+    // 取消與重設表單
+    $("#consultationForm").on("reset", function () {
+
+        $("#s09-select-area").empty().append(
+            '<option value="">請先選擇縣市</option>'
+        );
+
+        $("#s09-zipcode").val("");
+
+    });
+
+
+    // 課程預約確認
+    $("#consultationForm").submit(function (event) {
+
+        event.preventDefault();
+
+        Swal.fire({icon: "success", title: "表單驗證成功", text: "此為課堂預約功能示範，未實際送出資料。", confirmButtonColor: "#B85C7B"});
+
+    });
+
+});
+
+</script>
+<!-- 今日課程：WOW.js 與 Animate.css 整合 -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+<script>
+(function () {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const groups = [
+        ['#quick .row > div', 'fadeInUp'],
+        ['#about .row > div:first-child', 'lightSpeedInLeft'],
+        ['#about .row > div:last-child', 'lightSpeedInRight'],
+        ['.timeline-item', 'fadeInUp'],
+        ['#philosophy .row > div', 'fadeInRight'],
+        ['#teachers .teacher-card', 'flipInY'],
+        ['#courses .course-card', 'zoomIn'],
+        ['#pricing .row > div', 'zoomIn'],
+        ['#features .row > div', 'fadeInUp'],
+        ['#gallery .row > div', 'zoomIn'],
+        ['#location .section-title', 'fadeInUp'],
+        ['#consultation .section-title', 'zoomIn'],
+        ['#recruitment .row > div > div', 'fadeInUp'],
+        ['#contact .row > div', 'fadeInUp']
+    ];
+    if (typeof WOW === 'function') {
+        groups.forEach(([selector, effect]) => {
+            document.querySelectorAll(selector).forEach((el, i) => {
+                el.classList.add('wow', 'animate__' + effect);
+                el.dataset.wowDuration = '0.9s';
+                el.dataset.wowDelay = (i % 4 * 0.12).toFixed(2) + 's';
+                el.dataset.wowIteration = '1';
+            });
+        });
+        const pulse = document.querySelector('#pricing .badge i');
+        if(pulse){pulse.classList.add('wow','animate__heartBeat');pulse.dataset.wowDuration='2s';pulse.dataset.wowIteration='infinite';}
+        const icon = document.querySelector('button[data-bs-target="#registerModal"] i');
+        if (icon) {
+            icon.classList.add('wow', 'animate__heartBeat');
+            icon.dataset.wowDuration = '1.4s';
+            icon.dataset.wowIteration = '3';
+        }
+        new WOW({animateClass: 'animate__animated', offset: 0, mobile: true, live: false}).init();
+    }
+    // 輪播每次切換時重新播放內層文字動畫，避免覆蓋外層定位 transform。
+    const carousel = document.getElementById('sewingCarousel');
+    function animateCaption(slide) {
+        if (!slide) return;
+        const caption = slide.querySelector('.carousel-caption');
+        if (!caption) return;
+        let inner = caption.querySelector('.caption-motion');
+        if (!inner) {
+            inner = document.createElement('div');
+            inner.className = 'caption-motion';
+            while (caption.firstChild) inner.appendChild(caption.firstChild);
+            caption.appendChild(inner);
+        }
+        inner.classList.remove('animate__animated', 'animate__zoomInUp');
+        void inner.offsetWidth;
+        inner.classList.add('animate__animated', 'animate__zoomInUp');
+    }
+    if (carousel) {
+        animateCaption(carousel.querySelector('.carousel-item.active'));
+        carousel.addEventListener('slid.bs.carousel', e => animateCaption(e.relatedTarget));
+    }
+})();
+</script>
+<script>
+// 閱讀進度、返回頂端、課程篩選及即時驗證
+(function () {
+    const bar = document.getElementById('readProgress');
+    const topBtn = document.getElementById('backTop');
+    function update() {
+        const max = document.documentElement.scrollHeight - innerHeight;
+        if (bar) bar.style.width = (max > 0 ? Math.min(100, Math.max(0, scrollY / max * 100)) : 0) + '%';
+        if (topBtn) topBtn.classList.toggle('visible', scrollY > 350);
+    }
+    addEventListener('scroll', update, { passive: true });
+    addEventListener('resize', update);
+    update();
+    topBtn?.addEventListener('click', () => scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }));
+    if (window.bootstrap) bootstrap.ScrollSpy.getOrCreateInstance(document.body, { target: '#mainNav', rootMargin: '-100px 0px -45%' });
+    const filters = document.querySelectorAll('#courseFilters button');
+    const cards = document.querySelectorAll('#courses [data-category]');
+    filters.forEach(btn => btn.addEventListener('click', () => {
+        let count = 0;
+        filters.forEach(b => {
+            b.classList.toggle('active', b === btn);
+            b.setAttribute('aria-pressed', String(b === btn));
+        });
+        cards.forEach(card => {
+            const show = btn.dataset.filter === 'all' || card.dataset.category === btn.dataset.filter;
+            card.classList.toggle('d-none', !show);
+            if (show) {
+                count++;
+                const inner = card.querySelector('.course-card');
+                if (inner) { inner.style.visibility = 'visible'; inner.style.animationName = ''; }
+            }
+        });
+        document.getElementById('filterCount').textContent = '共 ' + count + ' 門課程';
+        if (window.bootstrap) bootstrap.ScrollSpy.getInstance(document.body)?.refresh();
+        update();
+    }));
+    const form = document.getElementById('consultationForm');
+    if (!form) return;
+    const phone = form.querySelector('input[type=tel]');
+    if (phone) phone.pattern = '[0-9+\\(\\)\\s\\-]{8,20}';
+    const fields = [...form.querySelectorAll('input[required], select[required]')];
+    fields.forEach((el, i) => {
+        if (!el.id) el.id = 'consultField' + i;
+        const label = el.parentElement.querySelector('label');
+        if (label) label.htmlFor = el.id;
+        if (!el.parentElement.querySelector('.invalid-feedback')) {
+            const feedback = document.createElement('div');
+            feedback.className = 'invalid-feedback';
+            feedback.textContent = el === phone ? '請輸入有效電話格式' : '請確認此欄位內容';
+            el.after(feedback);
+        }
+        const check = () => {
+            el.classList.toggle('is-valid', el.checkValidity());
+            el.classList.toggle('is-invalid', !el.checkValidity());
+        };
+        ['input', 'change', 'blur'].forEach(event => el.addEventListener(event, check));
+    });
+    form.addEventListener('invalid', e => e.target.classList.add('is-invalid'), true);
+    form.addEventListener('reset', () => fields.forEach(el => el.classList.remove('is-valid', 'is-invalid')));
+})();
+</script></body>
+</html>
